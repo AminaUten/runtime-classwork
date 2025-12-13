@@ -1,7 +1,7 @@
 public class Product {
     String name;
-    double price;
-    Product(String n, double p) {
+    int price;
+    Product(String n, int p) {
         name = n;
         price = p;
     }

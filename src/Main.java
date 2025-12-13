@@ -28,6 +28,5 @@ public class Main {
             System.out.println(product.name);
             sum += product.price;
         } return sum;
-
     }
 }
